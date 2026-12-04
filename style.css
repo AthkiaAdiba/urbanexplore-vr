@@ -175,14 +175,14 @@ progress {
 }
 
 .number {
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: #d97706;
-  color: white;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #b45309;
+    color: white;
 }
 
 .activity-button.visited .number {

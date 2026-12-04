@@ -49,7 +49,7 @@ barriers and propose at least one improvement.
 Students compare cobblestones and smoother stone
 strips and consider their potential effects on mobility.
 
-### 2. Entrances and Level Changes
+### 2. Level changes
 
 Students investigate how steps and changes in
 ground level may influence independent access.

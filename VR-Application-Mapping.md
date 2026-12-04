@@ -52,6 +52,6 @@ https://support.thinglink.com/hc/en-us/articles/360024937833-FAQ-Teachers-K-12-H
 
 ## Scope and Limitations
 
-This mapping is preliminary and does not constitute
-a systematic literature review or a comparative
-experimental evaluation of VR platforms.
+This is a non-immersive, photograph-based prototype,
+rather than a fully immersive VR experience or
+a complete 360-degree virtual tour.

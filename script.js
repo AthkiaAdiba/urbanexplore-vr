@@ -14,7 +14,7 @@ const learningContent = {
   },
 
   level: {
-    title: "Entrances and Level Changes",
+    title: "Level changes",
 
     description:
       "Steps and changes in ground level can restrict " +
@@ -104,6 +104,13 @@ function updateProgress() {
 hotspots.forEach((hotspot) => {
   hotspot.addEventListener("click", () => {
     selectActivity(hotspot.dataset.topic);
+
+    if (window.innerWidth <= 900) {
+      document.querySelector(".information-card").scrollIntoView({
+        behavior: "smooth",
+        block: "nearest",
+      });
+    }
   });
 });
 

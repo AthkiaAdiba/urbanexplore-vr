@@ -78,7 +78,7 @@
                 class="hotspot"
                 data-topic="walking"
                 position="-1.85 0.95 -4.85"
-                radius="0.1"
+                radius="0.15"
                 color="#FF9800"
               >
               </a-sphere>
@@ -105,13 +105,18 @@
               >
               </a-sphere>
 
-              <a-camera position="0 2 0" fov="48" wasd-controls-enabled="false">
+              <a-camera
+                position="0 2 0"
+                fov="42"
+                wasd-controls-enabled="false"
+                look-controls="enabled: false"
+              >
               </a-camera>
             </a-scene>
           </div>
 
           <div class="scene-footer">
-            <span>Drag to look around.</span>
+            <span>Select a hotspot to investigate accessibility.</span>
             <span>Orange: unexplored | Green: explored</span>
           </div>
         </section>
@@ -143,7 +148,7 @@
               aria-pressed="false"
             >
               <span class="number">2</span>
-              Entrances and level changes
+              Level changes
             </button>
 
             <button
