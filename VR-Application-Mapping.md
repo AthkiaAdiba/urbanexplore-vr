@@ -53,7 +53,7 @@ for community participation.
 
 ## References
 
-[1] Pretorius, O., & Myburgh, H. (2025).
+[1] Pretorius, O. R., & Myburgh, H. (2025).
 Analysing Virtual Reality Applications in Built
 Environment Education: A Study of Existing Research.
 https://doi.org/10.34190/icer.2.1.4268

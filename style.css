@@ -110,7 +110,7 @@ body {
 
 .scene-container {
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 4 / 3;
   position: relative;
   background: #b5d9f2;
 }
@@ -410,11 +410,20 @@ footer {
 
 .activity-button,
 #reset-button {
-    min-height: 44px;
+  min-height: 44px;
 }
 
 .scene-description {
-    padding: 0 20px 14px;
-    font-size: 13px;
-    color: var(--muted);
+  padding: 0 20px 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Landscape mobile layout */
+
+@media (orientation: landscape) and (max-height: 500px) {
+    .scene-container {
+        max-width: 120vh;
+        margin: 0 auto;
+    }
 }

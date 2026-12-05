@@ -10,6 +10,10 @@ to explore how virtual environments could support inclusive
 urban planning education, hybrid teaching and community
 participation.
 
+## Live Demonstration
+
+[Explore UrbanExplore VR](https://urbanexplore-vr.vercel.app)
+
 ## Background and Motivation
 
 Accessibility is an important aspect of sustainable
@@ -92,6 +96,14 @@ built environment education.
 These concepts were applied through an interactive
 photographic scene, educational explanations, observation
 questions and proposed collaborative learning activities.
+
+The City of Helsinki's SuRaKu accessibility guidelines
+provide a relevant reference for further investigation,
+particularly their guidance on pedestrian streets and
+squares, walking surfaces and differences in elevation.
+
+The prototype does not perform a formal accessibility
+assessment against these criteria.
 
 ## Potential Applications
 
@@ -177,8 +189,8 @@ been conducted.
   show features outside the captured area.
 
 - Physical accessibility conditions, such as surface
-  irregularities, gradients, distances and crossing times,
-  cannot be measured accurately from the photograph alone.
+  irregularities, gradients, level differences and pathway
+  widths, cannot be measured accurately from the photograph alone.
 
 - Camera movement and immersive headset interaction are
   not supported by the current prototype.
@@ -192,9 +204,8 @@ been conducted.
 - Educational effectiveness and community participation
   outcomes have not been formally evaluated.
 
-- The photograph was taken in 2006 and does not
-  necessarily represent the current physical or
-  accessibility conditions at Keskustori.
+- The photograph is not recent and may not represent
+  current physical or accessibility conditions at Keskustori.
 
 ## Future Research
 
@@ -236,7 +247,9 @@ https://helsinkikaikille.hel.fi/en/guidelines-for-implementing-accessibility/nat
 - **Photograph:** Tampere downtown
 - **Photographer:** Paul Berzinn
 - **Location:** Keskustori, Tampere, Finland
-- **Date taken:** 3 January 2006
+- **Recorded date:** 3 January 2006, according to
+  Wikimedia Commons metadata. The actual capture date
+  is uncertain.
 - **Source:** Wikimedia Commons / Panoramio
 - **Licence:** Creative Commons Attribution-ShareAlike
   3.0 Unported (CC BY-SA 3.0)
@@ -244,8 +257,9 @@ https://helsinkikaikille.hel.fi/en/guidelines-for-implementing-accessibility/nat
   https://commons.wikimedia.org/wiki/File:Tampere_downtown_-_panoramio_-_Paul_Berzinn_(1).jpg
 - **Licence URL:**
   https://creativecommons.org/licenses/by-sa/3.0/
-- **Use:** The photograph is displayed within an
-  interactive A-Frame scene with educational hotspots.
+- **Use and changes:** A resized version of the original
+  photograph is displayed within an interactive A-Frame
+  scene with educational hotspots.
 - **Accessed:** 4 December 2026
 
 The photograph is used as a historical visual example
