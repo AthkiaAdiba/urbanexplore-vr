@@ -23,15 +23,16 @@
 
     <main class="container">
       <!-- Learning objective -->
+
       <section class="intro">
         <span class="eyebrow">Interactive learning activity</span>
 
         <h2>Inclusive Urban Planning</h2>
 
         <p>
-          Explore a public space in Tampere and investigate how urban design can
-          influence accessibility for people with different mobility and sensory
-          needs.
+          Explore a photographic representation of Keskustori in Tampere and
+          investigate how urban design can influence accessibility for people
+          with different mobility and sensory needs.
         </p>
 
         <div class="objective">
@@ -48,7 +49,9 @@
         <section class="scene-card">
           <div class="section-header">
             <h2>Explore the public space</h2>
-            <p>Select an orange hotspot to begin.</p>
+            <p>
+              Select a hotspot or use the learning activity buttons to begin.
+            </p>
           </div>
 
           <div class="scene-container">
@@ -59,7 +62,11 @@
               xr-mode-ui="enabled: false"
             >
               <a-assets>
-                <img id="public-space" src="assets/images/public-space.jpg" />
+                <img
+                  id="public-space"
+                  src="assets/images/public-space.jpg"
+                  alt="Tampere Central Square with stone paving, a fountain, lampposts and historic buildings."
+                />
               </a-assets>
 
               <a-sky color="#B5D9F2"></a-sky>
@@ -68,7 +75,7 @@
                 src="#public-space"
                 position="0 2 -5"
                 width="6"
-                height="3.1"
+                height="4.5"
               >
               </a-image>
 
@@ -77,7 +84,7 @@
                 id="walking-hotspot"
                 class="hotspot"
                 data-topic="walking"
-                position="-1.85 0.95 -4.85"
+                position="1.35 0.45 -4.85"
                 radius="0.15"
                 color="#FF9800"
               >
@@ -88,26 +95,26 @@
                 id="level-hotspot"
                 class="hotspot"
                 data-topic="level"
-                position="-1.7 1.6 -4.85"
-                radius="0.1"
+                position="-1.7 1.0 -4.85"
+                radius="0.15"
                 color="#FF9800"
               >
               </a-sphere>
 
-              <!-- Street crossing -->
+              <!-- Obstacles and clear routes -->
               <a-sphere
-                id="crossing-hotspot"
+                id="obstacles-hotspot"
                 class="hotspot"
-                data-topic="crossing"
-                position="2.35 1.45 -4.85"
-                radius="0.1"
+                data-topic="obstacles"
+                position="-0.65 1.02 -4.85"
+                radius="0.15"
                 color="#FF9800"
               >
               </a-sphere>
 
               <a-camera
                 position="0 2 0"
-                fov="42"
+                fov="55"
                 wasd-controls-enabled="false"
                 look-controls="enabled: false"
               >
@@ -119,6 +126,12 @@
             <span>Select a hotspot to investigate accessibility.</span>
             <span>Orange: unexplored | Green: explored</span>
           </div>
+
+          <p class="scene-description">
+            This photograph shows Tampere Central Square in 2006, including
+            different paving patterns, a fountain, lampposts and other features
+            of the public space.
+          </p>
         </section>
 
         <!-- Educational panel -->
@@ -130,7 +143,12 @@
             <strong id="progress-text">0 / 3</strong>
           </div>
 
-          <progress id="progress-bar" value="0" max="3"></progress>
+          <progress
+            id="progress-bar"
+            value="0"
+            max="3"
+            aria-label="Explored learning activities"
+          ></progress>
 
           <div class="activity-buttons">
             <button
@@ -153,11 +171,11 @@
 
             <button
               class="activity-button"
-              data-topic="crossing"
+              data-topic="obstacles"
               aria-pressed="false"
             >
               <span class="number">3</span>
-              Street crossing
+              Obstacles and clear routes
             </button>
           </div>
 
@@ -230,7 +248,7 @@
             </ol>
 
             <div class="application-outcome">
-              <strong>Learning outcome</strong>
+              <strong>Intended learning outcome</strong>
 
               <p>
                 Develop spatial understanding, critical thinking and
@@ -327,18 +345,49 @@
       </section>
 
       <!-- Research note -->
+
+      <!-- Research note -->
       <section class="research-note">
         <h2>About this learning environment</h2>
 
         <p>
-          UrbanExplore VR is a browser-based interactive 3D educational
-          prototype designed to explore the potential of virtual environments in
-          inclusive urban planning education.
+          UrbanExplore VR is a non-immersive, browser-based educational
+          prototype developed using A-Frame. It presents a photograph within an
+          interactive 3D scene to explore accessibility in urban public spaces.
         </p>
 
         <p>
           The photograph represents a single viewpoint. Observations should not
-          be treated as a comprehensive accessibility assessment.
+          be treated as a comprehensive accessibility assessment. Educational
+          effectiveness has not yet been formally evaluated.
+        </p>
+
+        <h3>Image attribution</h3>
+
+        <p>
+          Photograph: Tampere downtown by Paul Berzinn, taken on 3 January 2006.
+          Available through
+          <a
+            href="https://commons.wikimedia.org/wiki/File:Tampere_downtown_-_panoramio_-_Paul_Berzinn_(1).jpg"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Wikimedia Commons
+          </a>
+          under the
+          <a
+            href="https://creativecommons.org/licenses/by-sa/3.0/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            CC BY-SA 3.0 licence </a
+          >. Interactive hotspots have been added to the photographic scene.
+        </p>
+
+        <p>
+          This historical photograph is used for educational purposes and does
+          not necessarily represent current accessibility conditions at
+          Keskustori.
         </p>
       </section>
     </main>

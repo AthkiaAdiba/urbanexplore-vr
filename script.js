@@ -1,45 +1,47 @@
 const learningContent = {
-  walking: {
-    title: "Walking Surface",
+    walking: {
+        title: "Walking surface",
 
-    description:
-      "Different paving materials can affect mobility. " +
-      "Cobblestones may create difficulties for some users, " +
-      "while smoother and continuous surfaces may support " +
-      "more comfortable movement.",
+        description:
+            "Different paving materials and surface patterns " +
+            "can influence pedestrian mobility. Uneven surfaces " +
+            "may create difficulties for people using wheelchairs, " +
+            "walking aids or strollers.",
 
-    question:
-      "Which route might be easier with a wheelchair " +
-      "or stroller, and why?",
-  },
+        question:
+            "How might these paving surfaces affect someone " +
+            "using a wheelchair or walking aid?"
+    },
 
-  level: {
-    title: "Level changes",
+    level: {
+        title: "Level changes",
 
-    description:
-      "Steps and changes in ground level can restrict " +
-      "independent access. Step-free alternatives may " +
-      "improve accessibility for people with different " +
-      "mobility needs.",
+        description:
+            "Raised edges and changes in ground level may affect " +
+            "movement through public spaces. Clearly identifiable " +
+            "level changes and suitable pedestrian routes can " +
+            "support safer and more independent movement.",
 
-    question:
-      "Who might find these steps difficult, and what " +
-      "additional information would you need to check?",
-  },
+        question:
+            "How might changes in ground level affect movement, " +
+            "and what would you need to check on site?"
+    },
 
-  crossing: {
-    title: "Street Crossing",
+    obstacles: {
+        title: "Obstacles and clear routes",
 
-    description:
-      "Accessible pedestrian crossings should consider " +
-      "people with different sensory and mobility needs. " +
-      "Tactile paving, clear markings and suitable " +
-      "crossing signals can support safer movement.",
+        description:
+            "Street furniture, lampposts and other fixed objects " +
+            "can influence pedestrian movement. Providing clear " +
+            "and unobstructed walking routes is particularly " +
+            "important for people with mobility or visual impairments.",
 
-    question:
-      "What would help someone with low vision " + "cross this street safely?",
-  },
+        question:
+            "How should street furniture be positioned to " +
+            "maintain clear pedestrian routes?"
+    }
 };
+
 
 const hotspots = document.querySelectorAll(".hotspot");
 const buttons = document.querySelectorAll(".activity-button");
@@ -60,6 +62,8 @@ const visited = new Set();
 
 function selectActivity(topic) {
   const content = learningContent[topic];
+
+  if (!content) return;
 
   // Update educational information.
   infoTitle.textContent = content.title;
@@ -106,8 +110,12 @@ hotspots.forEach((hotspot) => {
     selectActivity(hotspot.dataset.topic);
 
     if (window.innerWidth <= 900) {
+      const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+
       document.querySelector(".information-card").scrollIntoView({
-        behavior: "smooth",
+        behavior: reducedMotion ? "instant" : "smooth",
         block: "nearest",
       });
     }

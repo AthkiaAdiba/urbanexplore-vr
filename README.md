@@ -2,10 +2,13 @@
 
 ### Exploring Accessibility in Urban Public Spaces
 
-UrbanExplore VR is a browser-based interactive 3D
-educational prototype that explores how virtual
-environments could support inclusive urban planning
-education, hybrid teaching and community participation.
+UrbanExplore VR is a non-immersive, browser-based educational
+prototype developed using A-Frame, HTML, CSS and JavaScript.
+
+It presents a photograph within an interactive 3D scene
+to explore how virtual environments could support inclusive
+urban planning education, hybrid teaching and community
+participation.
 
 ## Background and Motivation
 
@@ -42,23 +45,28 @@ barriers and propose at least one improvement.
 - Proposed hybrid teaching activities
 - Proposed grassroots innovation activities
 
+
 ## Learning Activities
 
-### 1. Walking Surface
+### 1. Walking surface
 
-Students compare cobblestones and smoother stone
-strips and consider their potential effects on mobility.
+Students examine different paving patterns and consider
+how surface conditions may influence mobility for people
+using wheelchairs, walking aids or strollers.
 
 ### 2. Level changes
 
-Students investigate how steps and changes in
-ground level may influence independent access.
+Students investigate raised edges and changes in ground
+level and consider their potential effects on pedestrian
+movement and independent access.
 
-### 3. Street Crossing
+### 3. Obstacles and clear routes
 
-Students consider how pedestrian crossings could
-better accommodate people with sensory and
-mobility needs.
+Students examine the placement of street furniture and
+other fixed objects and consider how clear pedestrian
+routes can support people with different mobility and
+sensory needs.
+
 
 ## Methodology
 
@@ -76,9 +84,14 @@ Alternative HTML buttons were included to allow
 users to access the educational information
 without interacting directly with the 3D scene.
 
-The educational design was informed by literature
-on virtual reality applications in built
-environment education.
+The educational design draws on Pretorius and Myburgh
+(2025), particularly their discussion of visualisation,
+participation, collaboration and knowledge transfer in
+built environment education.
+
+These concepts were applied through an interactive
+photographic scene, educational explanations, observation
+questions and proposed collaborative learning activities.
 
 ## Potential Applications
 
@@ -102,42 +115,86 @@ or community workshops.
 
 ## Technology Stack
 
-- A-Frame
+- A-Frame 1.7.0
 - HTML5
 - CSS3
-- JavaScript
+- JavaScript (Vanilla JavaScript)
 
 ## Running the Project Locally
 
-Clone the repository and open index.html
-using VS Code Live Server or another local
-HTTP server.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/AthkiaAdiba/urbanexplore-vr.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd urbanexplore-vr
+   ```
+
+3. Open `index.html` using VS Code Live Server,
+   or start a local HTTP server.
+
+   ```bash
+   python -m http.server 8000
+   ```
+
+4. If using the Python server, open
+   `http://localhost:8000` in your browser.
+
+An internet connection is required to load A-Frame
+from the external CDN. No additional npm packages,
+backend or database are required.
 
 ## Preliminary Testing
 
-The prototype was tested locally during development.
-
-The following functions were demonstrated:
+The prototype was tested locally during development
+to check the following functions:
 
 - Displaying the photographic environment
-- Selecting interactive hotspots
-- Updating educational information
+- Selecting the three interactive hotspots
+- Updating educational content
 - Tracking explored learning activities
 - Displaying the activity completion message
 
-Educational effectiveness has not yet been evaluated.
+The preliminary testing focused on technical functionality
+rather than learning outcomes. Progress tracking indicates
+which activities have been opened, not whether the learner
+has understood the educational content.
+
+No formal evaluation of educational effectiveness has
+been conducted.
 
 ## Limitations
 
-- The environment uses a flat photograph rather
-  than a full 360-degree or reconstructed 3D location.
-- The photograph represents a single viewpoint.
-- The prototype does not simulate physical
-  accessibility conditions accurately.
-- Immersive headset functionality has not been tested.
-- Observations cannot replace an on-site
-  accessibility assessment.
-- Learning outcomes have not been formally evaluated.
+- This is a non-immersive, photograph-based prototype,
+  not a complete 360-degree virtual tour or reconstructed
+  3D urban environment.
+
+- The photograph represents a single viewpoint and cannot
+  show features outside the captured area.
+
+- Physical accessibility conditions, such as surface
+  irregularities, gradients, distances and crossing times,
+  cannot be measured accurately from the photograph alone.
+
+- Camera movement and immersive headset interaction are
+  not supported by the current prototype.
+
+- The activity provides alternative HTML buttons, but
+  comprehensive accessibility testing has not been conducted.
+
+- Observations cannot replace an on-site accessibility
+  assessment or consultation with people with disabilities.
+
+- Educational effectiveness and community participation
+  outcomes have not been formally evaluated.
+
+- The photograph was taken in 2006 and does not
+  necessarily represent the current physical or
+  accessibility conditions at Keskustori.
 
 ## Future Research
 
@@ -157,23 +214,41 @@ See [VR-Application-Mapping.md](VR-Application-Mapping.md)
 for a preliminary comparison of approaches to
 VR-based education and community participation.
 
-## Academic Reference
+## References
 
-Pretorius, O., & Myburgh, H. (2025).
-Analysing Virtual Reality Applications in Built
-Environment Education: A Study of Existing Research.
-
-Proceedings of the 2nd International Conference
-on Education Research, pp. 157–165.
-
+Pretorius, O. R., & Myburgh, H. (2025).
+Analysing virtual reality applications in built environment
+education: A study of existing research.
+International Conference on Education Research,
+2(1), 157–165.
 https://doi.org/10.34190/icer.2.1.4268
+
+A-Frame. (n.d.). Introduction (version 1.7.0 documentation).
+https://aframe.io/docs/1.7.0/introduction/
+
+City of Helsinki. (n.d.).
+Nationwide guidelines on outdoor areas (SuRaKu).
+https://helsinkikaikille.hel.fi/en/guidelines-for-implementing-accessibility/nationwide-guidelines-on-outdoor-areas/
+
 
 ## Image Attribution
 
-- Location: Pellavantori, Tampella, Tampere, Finland
-- Source: Toimitilat.fi
-- Advertiser: Ajomesta Oy
-- Photographer: Not specified
-- Licence: Public reuse permission not verified
-- Source URL: https://www.toimitilat.fi/toimitila/10676908-toimistotilat-liiketilat-nayttelytilat-tyotilat-tampere-pellavantori-2
-- Accessed: 4 December 2026
+- **Photograph:** Tampere downtown
+- **Photographer:** Paul Berzinn
+- **Location:** Keskustori, Tampere, Finland
+- **Date taken:** 3 January 2006
+- **Source:** Wikimedia Commons / Panoramio
+- **Licence:** Creative Commons Attribution-ShareAlike
+  3.0 Unported (CC BY-SA 3.0)
+- **Original source:**
+  https://commons.wikimedia.org/wiki/File:Tampere_downtown_-_panoramio_-_Paul_Berzinn_(1).jpg
+- **Licence URL:**
+  https://creativecommons.org/licenses/by-sa/3.0/
+- **Use:** The photograph is displayed within an
+  interactive A-Frame scene with educational hotspots.
+- **Accessed:** 4 December 2026
+
+The photograph is used as a historical visual example
+for educational exploration. It is not intended to
+represent current accessibility conditions or replace
+an on-site accessibility assessment.
